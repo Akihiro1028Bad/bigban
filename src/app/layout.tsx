@@ -16,9 +16,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.thepicklebang.com"),
   title: "THE PICKLE BANG THEORY | Premium Indoor Pickleball",
   description:
     "クロスミントン世界王者が手がけるプレミアムインドアピックルボール施設。本八幡駅徒歩1分。",
+  openGraph: {
+    type: "website",
+    siteName: "THE PICKLE BANG THEORY",
+    locale: "ja_JP",
+  },
 };
 
 export default function RootLayout({
